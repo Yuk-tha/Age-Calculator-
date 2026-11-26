@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <h1>Age Calculator</h1>
+
+        <p class="subtitle">
+            Discover your exact age in years, months and days.
+        </p>
+
+        <div class="input-section">
+
+            <label for="birthDate">Enter Your Date of Birth</label>
+
+            <input type="date" id="birthDate">
+
+            <button id="calculateBtn">
+                Calculate Age
+            </button>
+
+            <button id="resetBtn" class="reset-btn">
+                Reset
+            </button>
+
+        </div>
+
+        <div id="result" class="result" hidden>
+
+            <h2>Your Age</h2>
+
+            <div class="age-details">
+
+                <div class="age-box">
+                    <span id="years">0</span>
+                    <p>Years</p>
+                </div>
+
+                <div class="age-box">
+                    <span id="months">0</span>
+                    <p>Months</p>
+                </div>
+
+                <div class="age-box">
+                    <span id="days">0</span>
+                    <p>Days</p>
+                </div>
+
+            </div>
+
+            <p id="birthdayMessage"></p>
+
+        </div>
+
+        <p id="message"></p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
